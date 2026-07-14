@@ -1,0 +1,57 @@
+body{
+    margin:0;
+    font-family:Arial, Helvetica, sans-serif;
+    background:#111;
+}
+
+.login-container{
+
+    min-height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    background:#111;
+
+}
+
+.login-card{
+
+    width:360px;
+
+    background:#1b1b1b;
+
+    padding:40px;
+
+    border-radius:12px;
+
+    box-shadow:0px 0px 15px rgba(0,0,0,.4);
+
+    text-align:center;
+
+}
+
+.logo{
+
+    width:150px;
+
+    margin-bottom:25px;
+
+}
+
+.login-card h1{
+
+    color:white;
+
+    margin-bottom:35px;
+
+}
+
+.login-card .btn{
+
+    margin-top:30px;
+
+}

@@ -1,0 +1,47 @@
+.navbar{
+
+    background:#d62828;
+
+    color:white;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:18px 35px;
+
+}
+
+.logo-app{
+
+    font-size:28px;
+
+    font-weight:bold;
+
+}
+
+.navbar ul{
+
+    list-style:none;
+
+    display:flex;
+
+    gap:25px;
+
+}
+
+.navbar li{
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+.navbar li:hover{
+
+    color:#ffd166;
+
+}
